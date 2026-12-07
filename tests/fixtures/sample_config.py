@@ -1,1 +1,1 @@
-PASSWORD = "test-only-not-real"
+SAMPLE_AUTH_VALUE = "test-only-not-real"
